@@ -1,0 +1,12 @@
+{
+  "brand": "Aurora Soda",
+  "headline": "Taste the summer",
+  "tagline": "New sparkling citrus flavor",
+  "cta": "Find it near you",
+  "url": "aurorasoda.example",
+  "colors": {
+    "background": "#D7263D",
+    "accent": "#FFFFFF",
+    "text": "#FFFFFF"
+  }
+}
